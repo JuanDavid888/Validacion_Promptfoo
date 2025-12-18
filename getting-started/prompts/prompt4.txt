@@ -1,0 +1,24 @@
+Necesito que corrijas unas cosas, primero que las opciones en la barra, quitale la línea que aparece cuando es una redirección de página.
+
+Posteriormente quiero que en cada una de esas páginas el estilo sea también navideño, no solamente la lista o destacados y ya.
+
+Añade la parte de arriba y para devolverse. Recuerda que es con el mismo enfoque, para dispositivos móviles y computadoras, manteniendo una buena documentación.
+
+Requisitos:
+- Usar solo HTML y CSS
+- Código bien estructurado y comentado
+- Catálogo pequeño de ropa
+- Colores navideños
+- Diseño responsive (mobile y desktop)
+
+Formato de respuesta OBLIGATORIO:
+
+index.html
+```html
+<!-- Contenido completo del archivo index.html aquí -->
+```
+
+styles.css
+```css
+/* Contenido completo del archivo styles.css aquí */
+```

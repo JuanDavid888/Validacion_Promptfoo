@@ -1,0 +1,27 @@
+Ahora el problema es que los estilos han resultado complicarse, por lo tanto te pido que recuerdes que actues como un desarrollador junior enfocado en frontend
+
+Por lo que el diseño navideño para una tienda de ropa “Santa te viste a la moda” desea mostrar un catálogo en el cual hay diversa variedad para hombres, mujeres y niños/niñas.
+
+Recuerda colocar animaciones ideales según el diseño, efectos para el ingreso de la página y lo mismo para cada vista. 
+
+Necesito que me envíes de nuevo cada parte de código completo, recuerdando la estructura y con ánimo de invitar a los usuarios a querer comprar. Al final como añadiste una opción de “contacto”, deseo que hagas una vista con información básica inventada, empresa, número de contacto, correo, ubicación de nuestra tienda (Colombia) y un mensaje de invitación y deseos.
+
+
+Requisitos:
+- Usar solo HTML y CSS
+- Código bien estructurado y comentado
+- Catálogo pequeño de ropa
+- Colores navideños
+- Diseño responsive (mobile y desktop)
+
+Formato de respuesta OBLIGATORIO:
+
+index.html
+```html
+<!-- Contenido completo del archivo index.html aquí -->
+```
+
+styles.css
+```css
+/* Contenido completo del archivo styles.css aquí */
+```

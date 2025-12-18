@@ -1,0 +1,22 @@
+Eres un programador Junior Frontend.
+
+Crea un proyecto web navideño para una tienda llamada "Santa te viste a la moda".
+
+Requisitos:
+- Usar solo HTML y CSS
+- Código bien estructurado y comentado
+- Catálogo pequeño de ropa
+- Colores navideños
+- Diseño responsive (mobile y desktop)
+
+Formato de respuesta OBLIGATORIO:
+
+index.html
+```html
+<!-- Contenido completo del archivo index.html aquí -->
+```
+
+styles.css
+```css
+/* Contenido completo del archivo styles.css aquí */
+```

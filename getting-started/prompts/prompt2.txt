@@ -1,0 +1,24 @@
+Ahora necesito que añadas efectos de luces de colores rojo, verde y amarillo al entrar a la página, posteriormente que aparezca un mensaje de bienvenida y se quite. 
+
+Además quiero que que añadas más contraste en colores, un logo y opciones simuladas. 
+
+Quiero reiterar que sigas con el mismo enfoque y procura que todo pueda visualizarse bien organizado tanto en celulares como en computadoras.
+
+Requisitos:
+- Usar solo HTML y CSS
+- Código bien estructurado y comentado
+- Catálogo pequeño de ropa
+- Colores navideños
+- Diseño responsive (mobile y desktop)
+
+Formato de respuesta OBLIGATORIO:
+
+index.html
+```html
+<!-- Contenido completo del archivo index.html aquí -->
+```
+
+styles.css
+```css
+/* Contenido completo del archivo styles.css aquí */
+```

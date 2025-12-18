@@ -1,0 +1,24 @@
+Bajo la misma mecanica, quiero que crees nuevas vistas para el modo vista y para destacados, por lo que es necesario que crees en una carpeta esos diseños. 
+
+En el cual al entrar aparezca un efecto de aparecer, para coordinar el cambio.
+
+También deseo que incluyas más tarjetas con diferentes opciones para hombres, mujeres y niños. (La Mejor)
+
+Requisitos:
+- Usar solo HTML y CSS
+- Código bien estructurado y comentado
+- Catálogo pequeño de ropa
+- Colores navideños
+- Diseño responsive (mobile y desktop)
+
+Formato de respuesta OBLIGATORIO:
+
+index.html
+```html
+<!-- Contenido completo del archivo index.html aquí -->
+```
+
+styles.css
+```css
+/* Contenido completo del archivo styles.css aquí */
+```
