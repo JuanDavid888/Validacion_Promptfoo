@@ -3,14 +3,10 @@ description: 'Getting started'
 # Optionally set API keys here instead of exporting environment variables.
 # Never commit real keys to source control.
 env:
-  GEMINI_API_KEY: sk...
+  GEMINI_API_KEY: AIzaSyAsfUdTq-VKcCBaquhfVa2O7lRzhqhs_y8
 
 prompts:
-  - file://prompts/prompt1.txt
-  - file://prompts/prompt2.txt
-  - file://prompts/prompt3.txt
-  - file://prompts/prompt4.txt
-  - file://prompts/prompt5.txt
+  - file://prompts/prompts-juntos.txt
 
 providers:
   - "google:gemini-2.5-flash"
@@ -21,10 +17,9 @@ providers:
 
 tests:
   - assert:
-      # Verifica que haya un index.html
       - type: contains
-        value: 'index.html'
+        value: index.html
 
-      # Verifica que haya un archivo CSS
       - type: contains
-        value: 'styles.css'
+        value: styles.css
+      
