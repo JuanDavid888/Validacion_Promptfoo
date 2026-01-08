@@ -1,25 +1,27 @@
 # yaml-language-server: $schema=https://promptfoo.dev/config-schema.json
-description: 'Getting started'
+description: 'Proyecto frontend navideño - Santa te viste a la moda'
 # Optionally set API keys here instead of exporting environment variables.
 # Never commit real keys to source control.
 env:
-  GEMINI_API_KEY: AIzaSyAsfUdTq-VKcCBaquhfVa2O7lRzhqhs_y8
+  GEMINI_API_KEY: AIzaSyDu5kaIFwTelewdZTGbM0ps65Y0_olNF5w
 
 prompts:
   - file://prompts/prompts-juntos.txt
 
 providers:
-  - "google:gemini-2.5-flash"
   - "google:gemini-2.5-flash-lite"
   # Or setup models from other providers
   # - anthropic:messages:claude-sonnet-4-5-20250929
   # - vertex:gemini-2.5-pro
 
 tests:
+  # Archivos principales
   - assert:
       - type: contains
         value: index.html
 
       - type: contains
         value: styles.css
-      
+
+      - type: contains
+        value: script.js
